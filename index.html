@@ -536,7 +536,7 @@ body.lyy-account-embed #auth-member{max-width:100%!important}
 .owner-reference-card button{display:block;margin:12px auto 0;border:1px solid var(--gold);border-radius:20px;padding:6px 12px;background:transparent;color:var(--text)}
 @media(max-width:600px){.owner-reference-nav{padding:4px}.owner-reference-nav button,.owner-reference-nav a{font-size:14px}.owner-reference-header,.owner-reference-card{padding:8px}}
 .owner-reference-home-row{display:flex;justify-content:flex-end;margin:6px 0}.owner-reference-edit-close{justify-self:end;font-size:24px;line-height:1;padding:4px 10px;border:1px solid var(--line);border-radius:7px;background:transparent;color:var(--text)}.owner-reference-edit-close[hidden]{display:none!important}
-</style></head>
+</style><style id="mobile-home-nav-cleanup">@media(max-width:760px), (orientation:landscape) and (max-height:500px) and (max-width:1000px){#home-view.edition .edition-header .edition-nav{display:none!important}}</style></head>
 <body><script>if(new URLSearchParams(location.search).has('account_embed')&&window.parent!==window)document.body.classList.add('lyy-account-embed');</script>
 <div class="sitebar"><div class="wrap navrow"><a class="brand" href="#home"><span>真实之声</span><small>说出心声 · 听见彼此</small></a><nav class="navlinks" id="navlinks" aria-label="网站导航"><a href="#home">首页</a><a href="/forum.html">公共论坛</a><a href="#community-feed">最新讨论</a><a href="/articles.html">文章专区</a><a href="/library.html">资料库</a><a href="https://famelack.com/" target="_blank" data-external-bypass="true" rel="noopener noreferrer">全球直播</a><a href="/aid.html">公益援助</a><a href="/suggestions.html">网站建议</a><a href="#about">关于平台</a></nav><div class="nav-actions"><button class="mini-btn gold" id="nav-login" type="button">注册 / 登录</button><button class="mini-btn" id="nav-user" type="button" hidden>我的账户 <span id="nav-member-level" class="nav-member-level" hidden></span></button><a class="mini-btn" id="nav-member-space" href="/member-space.html">会员空间</a><button class="mini-btn" id="nav-admin" type="button" hidden>评论管理</button><button class="mini-btn menu-toggle" id="menu-toggle" type="button" aria-label="展开菜单">☰</button></div></div></div>
 <div id="home-view" class="edition">
@@ -558,7 +558,6 @@ body.lyy-account-embed #auth-member{max-width:100%!important}
     <a href="/library.html"><span aria-hidden="true" data-edition-icon="layers"></span><span>资料库</span></a>
     <a href="/forum.html"><span aria-hidden="true" data-edition-icon="chat"></span><span>论坛</span></a>
     <a href="/gospel.html"><span aria-hidden="true" data-edition-icon="headphones"></span><span class="edition-desktop-only">福音录音</span><span class="edition-phone-only">录音</span></a>
-    <button type="button" class="edition-phone-member" data-edition-action="account"><span aria-hidden="true" data-edition-icon="users"></span><span>会员中心</span></button>
     <a href="#edition-announcements" class="edition-desktop-only"><span aria-hidden="true" data-edition-icon="bell"></span><span>网站公告</span></a>
     <a href="#about" class="edition-desktop-only"><span aria-hidden="true" data-edition-icon="info"></span><span>关于本站</span></a>
   </nav>
@@ -622,6 +621,7 @@ body.lyy-account-embed #auth-member{max-width:100%!important}
         <button type="button" data-edition-action="publish"><span aria-hidden="true" data-edition-icon="pen"></span><span>发布文章</span></button>
         <button type="button" data-edition-action="comment"><span aria-hidden="true" data-edition-icon="chat"></span><span>发表评论</span></button>
         <button type="button" data-edition-action="save"><span aria-hidden="true" data-edition-icon="star"></span><span>收藏内容</span></button>
+        <button type="button" data-edition-action="account"><span aria-hidden="true" data-edition-icon="users"></span><span>会员中心</span></button>
       </div>
     </section>
     <aside class="edition-sidebar" id="categories">
